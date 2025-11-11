@@ -1,0 +1,94 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  background-color: #d9dcdf;
+  font-family: 'Inter', sans-serif;
+  color: #111;
+}
+
+.login-box {
+  background-color: #f5f5f5;
+  border: 2px solid #999;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  padding: 40px;
+  width: 320px;
+  text-align: center;
+  margin: auto;
+}
+
+.login-box h1 {
+  font-family: 'Alfa Slab One', cursive;
+  color: #d33b2c;
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.login-box input {
+  width: 90%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin: 8px 0;
+  background-color: #fff;
+  outline: none;
+  font-size: 1em;
+  display: none; /* começa oculto */
+  font-family: 'Inter', sans-serif;
+}
+
+.user-type {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.user-type button {
+  background-color: #cfd3d6;
+  border: 2px solid #999;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: all 0.3s;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  color: #111;
+}
+
+.user-type button.active {
+  background-color: #d33b2c;
+  color: white;
+  border-color: #d33b2c;
+}
+
+.user-type button:hover {
+  background-color: #d33b2c;
+  color: white;
+  border-color: #d33b2c;
+}
+
+.login-box button#loginBtn {
+  margin-top: 15px;
+  background-color: #d33b2c;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-weight: 700;
+  font-family: 'Inter', sans-serif;
+  width: 100%;
+}
+
+.login-box button#loginBtn:hover {
+  background-color: #b72f23;
+}
+
